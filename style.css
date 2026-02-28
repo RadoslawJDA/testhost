@@ -1,0 +1,27 @@
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+}
+
+h1 {
+    color: white;
+    font-weight: bold;
+}
+
+.custom-card {
+    border-radius: 15px;
+    background-color: #ffffff;
+}
+
+.card {
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.btn {
+    margin-right: 10px;
+}
